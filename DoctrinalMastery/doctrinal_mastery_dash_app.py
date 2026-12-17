@@ -154,7 +154,7 @@ def _render_verse(verse, answer_values=None, submitted=False, shuffled_bank=None
                     ),
                     html.Div(
                         [
-                            html.Div("Word bank (10 words)", style={"fontWeight": "bold", "marginBottom": "0.7rem"}),
+                            html.Div(f"Word bank ({len(verse['blanks'])} words)", style={"fontWeight": "bold", "marginBottom": "0.7rem"}),
                             html.Div(
                                 word_bank,
                                 id=f"{PREFIX}-word-bank",
@@ -283,7 +283,7 @@ def _render_game(state):
                 html.Div(
                     [
                         html.Div(f"Team {current_team} scored {total_round_pts} points this round!"),
-                        html.Div(f"• Words: {correct_words}/10 correct ({correct_words} pts)"),
+                        html.Div(f"• Words: {correct_words}/{len(correct_answers)} correct ({correct_words} pts)"),
                         html.Div(f"• Reference: {ref_status_msg}"),
                     ],
                     style={
