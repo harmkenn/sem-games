@@ -1,610 +1,783 @@
 feud_data = [
+    # --- NEW TESTAMENT ---
     {
-        "question": "Name a Prophet who wrote in the Book of Mormon.",
+        "question": "Name one of Jesus's original Twelve Apostles.",
         "answers": [
-            ("Nephi", 35),
-            ("Mormon", 28),
-            ("Moroni", 15),
-            ("Jacob", 10),
-            ("Alma", 7),
-            ("Ether", 5)
-        ]
+            ("Peter", 34),
+            ("John", 18),
+            ("Judas Iscariot", 15),
+            ("Matthew", 10),
+            ("James", 8),
+            ("Thomas", 6),
+            ("Andrew", 5),
+            ("Philip", 4),
+        ],
     },
     {
-        "question": "Things a missionary takes on a mission.",
+        "question": "Name a place Jesus visited during His mortal ministry.",
         "answers": [
-            ("Scriptures", 32),
-            ("Suits / Clothes", 25),
-            ("Name Tag", 18),
-            ("Pictures of Family", 12),
-            ("Journal", 8),
-            ("Garments", 5)
-        ]
+            ("Jerusalem", 30),
+            ("Nazareth", 20),
+            ("Bethlehem", 16),
+            ("Sea of Galilee", 12),
+            ("Capernaum", 8),
+            ("Bethany", 6),
+            ("Jordan River", 4),
+            ("Cana", 4),
+        ],
     },
     {
-        "question": "Animals mentioned in the Bible.",
+        "question": "Name something Jesus used when performing a miracle.",
         "answers": [
-            ("Sheep / Lamb", 40),
-            ("Donkey / Ass", 20),
-            ("Lion", 15),
-            ("Camel", 10),
-            ("Dove", 8),
-            ("Serpent", 7)
-        ]
+            ("Water", 28),
+            ("Bread / Loaves", 23),
+            ("Fish", 17),
+            ("Mud / Clay", 14),
+            ("His Hands / Touch", 11),
+            ("Spit", 7),
+        ],
     },
     {
-        "question": "Reasons to visit the Bishop's office.",
+        "question": "Name a group of people Jesus often interacted with in the Gospels.",
         "answers": [
-            ("Tithing Settlement", 30),
-            ("Calling / Release", 25),
-            ("Temple Recommend", 20),
-            ("Repentance / Confession", 15),
-            ("Interview", 10)
-        ]
+            ("Pharisees", 31),
+            ("Fishermen", 21),
+            ("Tax Collectors", 16),
+            ("Lepers / The Sick", 13),
+            ("Children", 11),
+            ("Sadducees", 8),
+        ],
     },
     {
-        "question": "Primary songs everyone knows.",
+        "question": "Name an event from the final week of Jesus's life (Holy Week).",
         "answers": [
-            ("I Am a Child of God", 45),
-            ("Jesus Wants Me for a Sunbeam", 20),
-            ("Book of Mormon Stories", 15),
-            ("Popcorn Popping", 10),
-            ("Follow the Prophet", 5),
-            ("A Child's Prayer", 5)
-        ]
+            ("Crucifixion", 29),
+            ("Last Supper", 22),
+            ("Garden of Gethsemane", 18),
+            ("Resurrection", 14),
+            ("Triumphal Entry", 9),
+            ("Betrayal by Judas", 8),
+        ],
     },
     {
-        "question": "People who were gathered in the Stable at Christ's birth.",
+        "question": "Name a teaching or phrase from the Sermon on the Mount.",
         "answers": [
-            ("Mary", 30),
-            ("Joseph", 28),
-            ("Baby Jesus", 25),
-            ("Shepherds", 10),
-            ("Wise Men (Later)", 4),
-            ("Animals", 3)
-        ]
+            ("The Beatitudes", 27),
+            ("Turn the Other Cheek", 22),
+            ("Love Your Enemies", 17),
+            ("The Lord's Prayer", 13),
+            ("Salt of the Earth", 11),
+            ("Light of the World", 10),
+        ],
     },
     {
-        "question": "Something you might find in a church foyer.",
+        "question": "Name a food or drink mentioned in the New Testament.",
         "answers": [
-            ("Cheerios / Snacks", 35),
-            ("Hymn Books", 20),
-            ("Mothers / Babies", 15),
-            ("Programs / Bulletins", 15),
-            ("Lost and Found", 10),
-            ("Paintings", 5)
-        ]
+            ("Bread", 32),
+            ("Fish", 24),
+            ("Wine", 18),
+            ("Locusts & Honey", 11),
+            ("Figs", 8),
+            ("Water", 7),
+        ],
     },
     {
-        "question": "Books in the Book of Mormon.",
+        "question": "Name a person Jesus healed or raised from the dead.",
         "answers": [
-            ("Alma", 30),
-            ("Nephi (1st/2nd/3rd/4th)", 25),
-            ("Mosiah", 15),
-            ("Helaman", 10),
-            ("Ether", 10),
-            ("Moroni", 10)
-        ]
+            ("Lazarus", 36),
+            ("A Blind Man", 22),
+            ("The Ten Lepers", 15),
+            ("Jairus's Daughter", 11),
+            ("Woman Who Touched Robe", 9),
+            ("Paralyzed Man", 7),
+        ],
     },
     {
-        "question": "The 10 Plagues of Egypt.",
+        "question": "Name something that happened on the night Jesus was born.",
         "answers": [
-            ("Frogs", 25),
-            ("Locusts", 20),
-            ("Water to Blood", 15),
-            ("Lice / Gnats", 10),
-            ("Flies", 10),
-            ("Death of Firstborn", 10),
-            ("Darkness", 5),
-            ("Boils", 5)
-        ]
+            ("A New Star Appeared", 30),
+            ("Angels Sang", 25),
+            ("Shepherds Visited", 18),
+            ("Laid in a Manger", 13),
+            ("No Room at the Inn", 8),
+            ("Wrapped in Swaddling", 6),
+        ],
     },
     {
-        "question": "Things you do on Sunday.",
+        "question": "Name a gift or item associated with the Nativity story.",
         "answers": [
-            ("Go to Church", 40),
-            ("Nap", 25),
-            ("Eat / Roast", 15),
-            ("Family Time", 10),
-            ("Read Scriptures", 5),
-            ("Visit Family", 5)
-        ]
+            ("Gold", 27),
+            ("Frankincense", 22),
+            ("Myrrh", 20),
+            ("Manger", 14),
+            ("Swaddling Clothes", 10),
+            ("Bright Star", 7),
+        ],
     },
     {
-        "question": "Events in Joseph Smith's life.",
+        "question": "Name a woman featured in the New Testament.",
         "answers": [
-            ("First Vision", 40),
-            ("Translation of Gold Plates", 25),
-            ("Restoration of Priesthood", 15),
-            ("Organization of Church", 10),
-            ("Martyrdom / Carthage", 5),
-            ("Liberty Jail", 5)
-        ]
+            ("Mary (Mother of Jesus)", 33),
+            ("Mary Magdalene", 23),
+            ("Martha", 14),
+            ("Mary of Bethany", 11),
+            ("Elizabeth", 10),
+            ("Woman at the Well", 9),
+        ],
     },
     {
-        "question": "Miracles Jesus performed.",
+        "question": "Name something Jesus compared the Kingdom of Heaven to in His parables.",
         "answers": [
-            ("Walked on Water", 30),
-            ("Turned Water to Wine", 25),
-            ("Healed the Blind/Sick", 20),
-            ("Fed the 5000", 15),
-            ("Raised Lazarus/Dead", 5),
-            ("Calmed the Storm", 5)
-        ]
+            ("Mustard Seed", 30),
+            ("Pearl of Great Price", 21),
+            ("Hidden Treasure", 16),
+            ("Wedding Feast", 13),
+            ("Fishing Net", 11),
+            ("Leaven / Yeast", 9),
+        ],
     },
     {
-        "question": "Gifts of the Spirit.",
+        "question": "Name something the Apostle Peter is famous for.",
         "answers": [
-            ("Faith", 25),
-            ("Healing", 20),
-            ("Prophecy", 15),
-            ("Tongues", 15),
-            ("Knowledge / Wisdom", 15),
-            ("Miracles", 10)
-        ]
+            ("Walking on Water", 31),
+            ("Denying Christ 3 Times", 25),
+            ("Chief Apostle / Rock", 15),
+            ("Cutting Off a Soldier's Ear", 12),
+            ("Fishing / Casting Nets", 10),
+            ("Healing at the Temple", 7),
+        ],
     },
     {
-        "question": "Steps in the Plan of Salvation.",
+        "question": "Name something that happened to Paul (Saul) in the Book of Acts.",
         "answers": [
-            ("Premortal Life", 20),
-            ("Earth Life", 20),
-            ("Spirit World", 15),
-            ("Judgment", 15),
-            ("Resurrection", 15),
-            ("Celestial Kingdom", 15)
-        ]
+            ("Road to Damascus Vision", 34),
+            ("Shipwrecked", 21),
+            ("Put in Prison", 16),
+            ("Bitten by a Snake", 12),
+            ("Stoned / Persecuted", 10),
+            ("Escaped in a Basket", 7),
+        ],
     },
     {
-        "question": "Food found at a Ward Potluck.",
+        "question": "Name a book of the New Testament that is NOT one of the four Gospels.",
         "answers": [
-            ("Funeral Potatoes", 40),
-            ("Green Jello", 25),
-            ("Rolls", 10),
-            ("Casserole", 10),
-            ("Brownies / Cookies", 10),
-            ("Ham", 5)
-        ]
+            ("Acts", 26),
+            ("Revelation", 22),
+            ("Romans", 14),
+            ("1 & 2 Corinthians", 11),
+            ("Hebrews", 9),
+            ("James", 7),
+            ("Galatians", 6),
+            ("Ephesians", 5),
+        ],
     },
     {
-        "question": "Old Testament Prophets.",
+        "question": "Name a famous quote or phrase Jesus said.",
         "answers": [
-            ("Moses", 35),
-            ("Isaiah", 20),
-            ("Adam", 15),
-            ("Noah", 10),
-            ("Abraham", 10),
-            ("Elijah", 10)
-        ]
+            ("Follow Me", 28),
+            ("Love One Another", 23),
+            ("I Am the Way", 17),
+            ("Father, Forgive Them", 13),
+            ("Peace, Be Still", 10),
+            ("Feed My Sheep", 9),
+        ],
     },
     {
-        "question": "Things inside a Temple.",
+        "question": "Name something John the Baptist is known for.",
         "answers": [
-            ("Baptismal Font / Oxen", 30),
-            ("Altar", 25),
-            ("Celestial Room", 20),
-            ("Mirrors", 10),
-            ("Veil", 10),
-            ("Chandelier", 5)
-        ]
+            ("Baptizing Jesus", 42),
+            ("Wearing Camel Hair", 19),
+            ("Eating Locusts & Honey", 16),
+            ("Preaching in Wilderness", 11),
+            ("Being Beheaded", 7),
+            ("Being Jesus's Cousin", 5),
+        ],
     },
     {
-        "question": "Articles of Faith topics.",
+        "question": "Name a villain or antagonist in the New Testament.",
         "answers": [
-            ("Godhead (1st)", 25),
-            ("Repentance/Baptism (4th)", 20),
-            ("Tithing/Gathering (10th)", 15),
-            ("Bible/BoM (8th)", 15),
-            ("Prophets/Revelation (9th)", 15),
-            ("Chaste/Virtuous (13th)", 10)
-        ]
+            ("Judas Iscariot", 34),
+            ("King Herod", 23),
+            ("Pontius Pilate", 18),
+            ("Satan / The Devil", 12),
+            ("Caiaphas", 8),
+            ("Barabbas", 5),
+        ],
     },
     {
-        "question": "Women in the Scriptures.",
+        "question": "Name something that happened on the day Jesus was crucified.",
         "answers": [
-            ("Mary", 30),
-            ("Eve", 20),
-            ("Ruth", 15),
-            ("Esther", 10),
-            ("Sarah", 10),
-            ("Sariah", 10),
-            ("Emma Smith", 5)
-        ]
+            ("Temple Veil Was Torn", 32),
+            ("Darkness Covered Land", 24),
+            ("Earthquake", 19),
+            ("Rocks Split", 11),
+            ("Centurion Believed", 8),
+            ("Graves Opened", 6),
+        ],
     },
     {
-        "question": "Things a Deacon does.",
+        "question": "Name a symbol or title Jesus used to describe Himself.",
         "answers": [
-            ("Pass Sacrament", 50),
-            ("Collect Fast Offerings", 25),
-            ("Set up Chairs", 10),
-            ("Clean the Church", 10),
-            ("Usher", 5)
-        ]
+            ("Good Shepherd", 29),
+            ("Light of the World", 22),
+            ("Bread of Life", 17),
+            ("Living Water", 13),
+            ("True Vine", 10),
+            ("Cornerstone / Rock", 9),
+        ],
     },
     {
-        "question": "Enemies of the Nephites.",
+        "question": "Name a job or occupation mentioned in the New Testament.",
         "answers": [
-            ("Lamanites", 45),
-            ("Gadianton Robbers", 25),
-            ("Korihor", 10),
-            ("Sherem", 5),
-            ("Nehor", 5),
-            ("Zoramites", 5)
-        ]
+            ("Fisherman", 34),
+            ("Carpenter", 25),
+            ("Tax Collector", 16),
+            ("Shepherd", 12),
+            ("Tentmaker", 7),
+            ("Roman Soldier", 6),
+        ],
     },
     {
-        "question": "Famous Hymns.",
+        "question": "Name something that happened in the Parable of the Prodigal Son.",
         "answers": [
-            ("Spirit of God", 25),
-            ("I Am a Child of God", 20),
-            ("Called to Serve", 15),
-            ("High on the Mountain Top", 10),
-            ("We Thank Thee O God for a Prophet", 10),
-            ("Praise to the Man", 10),
-            ("Nearer, My God, to Thee", 10)
-        ]
+            ("Wasted His Inheritance", 31),
+            ("Fed / Ate with Pigs", 25),
+            ("Returned Home", 17),
+            ("Welcomed with a Feast", 12),
+            ("Asked for Money Early", 9),
+            ("Given a Robe & Ring", 6),
+        ],
     },
     {
-        "question": "Important places in Church History.",
+        "question": "Name a detail from the Parable of the Good Samaritan.",
         "answers": [
-            ("Salt Lake City", 30),
-            ("Nauvoo", 25),
-            ("Palmyra / Sacred Grove", 20),
-            ("Kirtland", 10),
-            ("Carthage", 10),
-            ("Winter Quarters", 5)
-        ]
+            ("Man Robbed & Beaten", 29),
+            ("Priest Walked By", 21),
+            ("Levite Walked By", 18),
+            ("Bandaged with Oil & Wine", 14),
+            ("Taken to an Inn", 11),
+            ("Paid the Innkeeper", 7),
+        ],
     },
     {
-        "question": "Reasons to go to Girls Camp / Scout Camp.",
+        "question": "Name a reason crowds followed Jesus in the New Testament.",
         "answers": [
-            ("Fun / Friends", 30),
-            ("Badges / Awards", 20),
-            ("Food / Cooking", 15),
-            ("Hiking / Nature", 15),
-            ("Testimony Meeting", 10),
-            ("Getting away from parents", 10)
-        ]
+            ("To Be Healed", 35),
+            ("To Hear Him Teach", 24),
+            ("To See Miracles", 17),
+            ("For Food / Bread", 11),
+            ("Curiosity / Rumors", 7),
+            ("Seeking the Messiah", 6),
+        ],
     },
     {
-        "question": "Keywords in the Sacrament Prayers.",
+        "question": "Name something that happened on the Day of Pentecost (Acts 2).",
         "answers": [
-            ("Always remember Him", 35),
-            ("Keep His commandments", 25),
-            ("Take upon them the name of thy Son", 20),
-            ("Witness unto thee", 10),
-            ("Spirit to be with them", 10)
-        ]
+            ("Speaking in Tongues", 36),
+            ("Tongues of Fire", 23),
+            ("Rushing Mighty Wind", 16),
+            ("Filled with Holy Ghost", 12),
+            ("Peter Preached", 7),
+            ("3,000 Were Baptized", 6),
+        ],
     },
     {
-        "question": "Fruits of the Spirit (Galatians 5).",
+        "question": "Name a city Paul traveled to on his missionary journeys.",
         "answers": [
-            ("Love", 30),
-            ("Joy", 20),
-            ("Peace", 15),
-            ("Patience / Longsuffering", 10),
-            ("Gentleness", 10),
-            ("Faith", 5),
-            ("Meekness", 5)
-        ]
+            ("Rome", 31),
+            ("Corinth", 21),
+            ("Ephesus", 16),
+            ("Athens", 13),
+            ("Philippi", 10),
+            ("Damascus", 9),
+        ],
     },
     {
-        "question": "Signs of the Second Coming.",
+        "question": "Name something mentioned in the Book of Revelation.",
         "answers": [
-            ("Wars and Rumors of Wars", 30),
-            ("Gospel preached to all nations", 20),
-            ("Earthquakes / Natural Disasters", 15),
-            ("Moon to Blood / Sun Darkened", 15),
-            ("Restoration of Israel", 10),
-            ("Temple in Jerusalem", 10)
-        ]
+            ("Four Horsemen", 28),
+            ("Seven Seals", 21),
+            ("Dragon / Beast", 16),
+            ("Angels & Trumpets", 13),
+            ("Tree of Life", 12),
+            ("Sea of Glass", 10),
+        ],
     },
     {
-        "question": "Things you shouldn't do in Sacrament Meeting.",
+        "question": "Name a story or detail from Jesus's childhood and youth.",
         "answers": [
-            ("Play on Phone / Game", 35),
-            ("Talk Loudly", 25),
-            ("Sleep", 15),
-            ("Eat (messy food)", 10),
-            ("Run around", 10),
-            ("Cry (if baby)", 5)
-        ]
+            ("Teaching in the Temple", 37),
+            ("Born in a Manger", 24),
+            ("Fleeing to Egypt", 15),
+            ("Growing Up in Nazareth", 10),
+            ("Helping with Carpentry", 8),
+            ("Visit of the Wise Men", 6),
+        ],
     },
     {
-        "question": "The Standard Works.",
+        "question": "Name something the Disciples did in the Garden of Gethsemane.",
         "answers": [
-            ("Book of Mormon", 40),
-            ("Bible (KJV)", 30),
-            ("Doctrine & Covenants", 20),
-            ("Pearl of Great Price", 10)
-        ]
+            ("Fell Asleep", 43),
+            ("Prayed", 19),
+            ("Cut Off Soldier's Ear", 15),
+            ("Ran Away / Fled", 12),
+            ("Kept Watch", 6),
+            ("Judas Kissed Jesus", 5),
+        ],
     },
     {
-        "question": "Kingdoms of Glory.",
+        "question": "Name someone who saw the resurrected Jesus in the New Testament.",
         "answers": [
-            ("Celestial", 50),
-            ("Terrestrial", 30),
-            ("Telestial", 15),
-            ("Outer Darkness (Not a kingdom but mentioned)", 5)
-        ]
+            ("Mary Magdalene", 35),
+            ("Peter", 19),
+            ("Thomas", 16),
+            ("The Apostles Together", 12),
+            ("Road to Emmaus Pair", 10),
+            ("Paul", 8),
+        ],
     },
     {
-        "question": "Pieces of the Armor of God.",
+        "question": "Name a quality Jesus called 'blessed' in the Beatitudes (Matthew 5).",
         "answers": [
-            ("Shield of Faith", 30),
-            ("Sword of the Spirit", 20),
-            ("Breastplate of Righteousness", 15),
-            ("Helmet of Salvation", 15),
-            ("Girdle of Truth (Loins girt)", 10),
-            ("Feet shod with Peace", 10)
-        ]
+            ("Peacemakers", 27),
+            ("The Meek", 22),
+            ("Pure in Heart", 17),
+            ("The Merciful", 13),
+            ("Poor in Spirit", 11),
+            ("Hunger for Righteousness", 10),
+        ],
     },
     {
-        "question": "Parables of Jesus.",
+        "question": "Name something Paul teaches about charity in 1 Corinthians 13.",
         "answers": [
-            ("Good Samaritan", 30),
-            ("Prodigal Son", 25),
-            ("Sower", 15),
-            ("Lost Sheep", 10),
-            ("Ten Virgins", 10),
-            ("Talents", 10)
-        ]
+            ("Never Faileth", 29),
+            ("Suffers Long / Patient", 22),
+            ("Is Kind", 18),
+            ("Envieth Not", 12),
+            ("Not Puffed Up", 10),
+            ("Greatest of Faith & Hope", 9),
+        ],
     },
     {
-        "question": "Cities in the Book of Mormon.",
+        "question": "Name an object or nature item used in one of Jesus's parables.",
         "answers": [
-            ("Zarahemla", 35),
-            ("Bountiful", 20),
-            ("Ammonihah", 15),
-            ("Jerusalem (New)", 10),
-            ("City of Nephi", 10),
-            ("Nauvoo (Just kidding)", 0)
-        ]
+            ("Seeds", 28),
+            ("Sheep", 23),
+            ("Coins / Talents", 18),
+            ("Oil Lamps", 13),
+            ("Pearls", 10),
+            ("Vineyard / Fig Tree", 8),
+        ],
     },
     {
-        "question": "Things you wear to church.",
+        "question": "Name a way Jesus showed love or service to others in the Gospels.",
         "answers": [
-            ("Suit / Tie", 30),
-            ("Dress / Skirt", 30),
-            ("White Shirt", 20),
-            ("Dress Shoes", 15),
-            ("Smile", 5)
-        ]
+            ("Washing Disciples' Feet", 30),
+            ("Healing the Sick", 24),
+            ("Feeding the Hungry", 18),
+            ("Forgiving Sins", 12),
+            ("Blessing Children", 9),
+            ("Atoning / Dying for Us", 7),
+        ],
     },
     {
-        "question": "Priesthood Offices.",
+        "question": "Name a famous New Testament scripture every Seminary student knows.",
         "answers": [
-            ("Deacon", 20),
-            ("Teacher", 15),
-            ("Priest", 15),
-            ("Elder", 20),
-            ("High Priest", 15),
-            ("Bishop", 10),
-            ("Apostle", 5)
-        ]
+            ("John 3:16 (God So Loved)", 32),
+            ("James 1:5 (Ask of God)", 27),
+            ("Matt. 5:16 (Light Shine)", 14),
+            ("Phil. 4:13 (All Things)", 11),
+            ("John 14:15 (If Ye Love Me)", 9),
+            ("Matt. 11:28 (Come Unto Me)", 7),
+        ],
+    },
+
+    # --- LDS & SEMINARY LIFE ---
+    {
+        "question": "Name an excuse a teenager gives for being late to Seminary.",
+        "answers": [
+            ("Slept Through Alarm", 38),
+            ("Lost Keys / Shoes", 18),
+            ("Traffic / Bad Weather", 15),
+            ("Waiting on a Sibling", 12),
+            ("Forgot It Was Seminary", 9),
+            ("Getting Breakfast", 8),
+        ],
     },
     {
-        "question": "Church Auxiliaries.",
+        "question": "Name something you always see during General Conference weekend.",
         "answers": [
-            ("Relief Society", 30),
-            ("Primary", 25),
-            ("Young Men / Young Women", 20),
-            ("Sunday School", 15),
-            ("Seminary", 10)
-        ]
+            ("Pajamas / Blankets", 31),
+            ("Cinnamon Rolls / Snacks", 24),
+            ("Notebooks / Coloring", 18),
+            ("People Falling Asleep", 12),
+            ("Tabernacle Choir", 8),
+            ("Red Chairs / Flowers", 7),
+        ],
     },
     {
-        "question": "Books in the Pearl of Great Price.",
+        "question": "Name something you almost always hear in Fast & Testimony Meeting.",
         "answers": [
-            ("Moses", 30),
-            ("Abraham", 30),
-            ("Joseph Smith—History", 20),
-            ("Articles of Faith", 15),
-            ("Joseph Smith—Matthew", 5)
-        ]
+            ("'Church Is True'", 33),
+            ("Thankful for Family", 22),
+            ("Travel / Vacation Story", 15),
+            ("Child Whispering on Mic", 12),
+            ("Crying / Getting Emotional", 10),
+            ("Long Awkward Silence", 8),
+        ],
     },
     {
-        "question": "Reasons to Fast.",
+        "question": "Name something found in a church gym (cultural hall).",
         "answers": [
-            ("Fast Sunday", 30),
-            ("Sick person / Healing", 25),
-            ("Guidance / Decision", 20),
-            ("Help someone else", 10),
-            ("Repentance", 10),
-            ("Missionary work", 5)
-        ]
+            ("Metal Folding Chairs", 31),
+            ("Basketball Hoops", 24),
+            ("Stage & Curtains", 16),
+            ("Carpeted Walls", 13),
+            ("Round Folding Tables", 9),
+            ("Piano / Sound System", 7),
+        ],
     },
     {
-        "question": "The 10 Commandments.",
+        "question": "Name something teenagers do at FSY or Youth Conference.",
         "answers": [
-            ("Thou shalt not kill", 20),
-            ("Honor thy father and mother", 20),
-            ("Thou shalt not steal", 15),
-            ("No other gods", 10),
-            ("Keep Sabbath holy", 10),
-            ("No adultery", 10),
-            ("Don't bear false witness", 10),
-            ("Don't covet", 5)
-        ]
+            ("Go to Dances", 30),
+            ("Make New Friends", 23),
+            ("Devotionals / Classes", 16),
+            ("Testimony Meeting", 12),
+            ("Variety Show / Musical", 10),
+            ("Stay Up Way Too Late", 9),
+        ],
     },
     {
-        "question": "Temples outside of Utah.",
+        "question": "Name a phrase you hear all the time in Latter-day Saint prayers.",
         "answers": [
-            ("Nauvoo, IL", 20),
-            ("Rome, Italy", 15),
-            ("Palmyra, NY", 10),
-            ("Laie, Hawaii", 10),
-            ("Idaho Falls / Rexburg", 10),
-            ("Kirtland (Historic)", 10),
-            ("London, England", 5)
-        ]
+            ("Nourish & Strengthen", 34),
+            ("Moisture / Rain", 21),
+            ("Travel Safely", 16),
+            ("Bless Those Not Here", 12),
+            ("Guide & Direct Us", 10),
+            ("Grateful for This Day", 7),
+        ],
     },
     {
-        "question": "Things you study in Seminary.",
+        "question": "Name something a Seminary student brings to class.",
         "answers": [
-            ("Book of Mormon", 25),
-            ("New Testament", 25),
-            ("Old Testament", 25),
-            ("Doctrine & Covenants", 25)
-        ]
+            ("Scriptures / Phone App", 33),
+            ("Blanket / Hoodie", 23),
+            ("Snacks / Drink", 17),
+            ("Pillow", 11),
+            ("Notebook / Pen", 9),
+            ("Sleepy Eyes / Bedhead", 7),
+        ],
     },
     {
-        "question": "Attributes of Christ.",
+        "question": "Name a common youth activity on a weeknight.",
         "answers": [
-            ("Love / Charity", 30),
-            ("Humility", 20),
-            ("Obedience", 15),
-            ("Patience", 10),
-            ("Knowledge", 10),
-            ("Virtue", 10),
-            ("Mercy", 5)
-        ]
+            ("Basketball / Sports", 29),
+            ("Service Project", 22),
+            ("Cooking / Baking", 16),
+            ("Temple Baptisms", 13),
+            ("Game Night", 11),
+            ("Hike / Campfire", 9),
+        ],
     },
     {
-        "question": "Tribes of Israel.",
+        "question": "Name something missionaries do on P-Day (Preparation Day).",
         "answers": [
-            ("Ephraim", 30),
-            ("Manasseh", 20),
-            ("Judah", 15),
-            ("Levi", 10),
-            ("Reuben", 5),
-            ("Dan", 5),
-            ("Benjamin", 5)
-        ]
+            ("Email / Call Family", 34),
+            ("Grocery Shopping", 21),
+            ("Do Laundry", 16),
+            ("Play Sports / Sightsee", 13),
+            ("Clean the Apartment", 10),
+            ("Cut Hair / Nap", 6),
+        ],
     },
     {
-        "question": "Things on a Sacrament Tray.",
+        "question": "Name a sign you're at a Church youth dance.",
         "answers": [
-            ("Bread", 40),
-            ("Water", 35),
-            ("Cups", 20),
-            ("Handle", 5)
-        ]
+            ("Awkward Wallflowers", 31),
+            ("Line Dances / Cha-Cha", 23),
+            ("Punch & Cookies", 16),
+            ("Chaperones Watching", 12),
+            ("Loud Gym Echo", 10),
+            ("Slow Song Panic", 8),
+        ],
     },
     {
-        "question": "Items in Food Storage.",
+        "question": "Name a calling in a typical ward.",
         "answers": [
-            ("Wheat", 30),
-            ("Rice", 20),
-            ("Beans", 15),
-            ("Honey / Sugar", 10),
-            ("Water", 10),
-            ("Canned Goods", 10),
-            ("Oats", 5)
-        ]
+            ("Bishop", 31),
+            ("Primary Teacher", 19),
+            ("Relief Society President", 15),
+            ("Chorister / Pianist", 13),
+            ("Youth Leader", 12),
+            ("Sunday School Teacher", 10),
+        ],
     },
     {
-        "question": "Young Women Values (Classic).",
+        "question": "Name a way to strengthen your testimony.",
         "answers": [
-            ("Faith", 20),
-            ("Divine Nature", 15),
-            ("Individual Worth", 15),
-            ("Knowledge", 10),
-            ("Choice and Accountability", 10),
-            ("Good Works", 10),
-            ("Integrity", 10),
-            ("Virtue", 10)
-        ]
+            ("Read Scriptures Daily", 31),
+            ("Pray Sincerely", 26),
+            ("Go to the Temple", 15),
+            ("Serve Others", 12),
+            ("Attend Church / Seminary", 9),
+            ("Keep the Commandments", 7),
+        ],
     },
     {
-        "question": "Ways to serve others.",
+        "question": "Name something you do to prepare for a youth temple trip.",
         "answers": [
-            ("Make a meal", 25),
-            ("Visit them", 20),
-            ("Help move", 15),
-            ("Babysit", 10),
-            ("Yard work", 10),
-            ("Listen", 10),
-            ("Pray for them", 10)
-        ]
+            ("Get Temple Recommend", 33),
+            ("Find Family Names", 24),
+            ("Put on Sunday Clothes", 16),
+            ("Pray / Prepare Spirit", 12),
+            ("Listen to Good Music", 9),
+            ("Invite Friends", 6),
+        ],
     },
     {
-        "question": "Mission Calls (Specific Places).",
+        "question": "Name a well-known Latter-day Saint movie.",
         "answers": [
-            ("Provo MTC", 20),
-            ("Brazil", 15),
-            ("Mexico", 10),
-            ("Japan", 10),
-            ("Philippines", 10),
-            ("Salt Lake City", 10),
-            ("England", 10),
-            ("Africa", 5)
-        ]
+            ("The RM", 26),
+            ("17 Miracles", 22),
+            ("The Best Two Years", 18),
+            ("Meet the Mormons", 13),
+            ("Ephraim's Rescue", 11),
+            ("The Singles Ward", 10),
+        ],
     },
     {
-        "question": "Things found in the Church Library.",
+        "question": "Name a way a Latter-day Saint shares the gospel today.",
         "answers": [
-            ("Pictures / Posters", 30),
-            ("Chalk / Markers", 20),
-            ("Scriptures", 15),
-            ("DVDs / TVs", 10),
-            ("Hymn Books", 10),
-            ("Librarian", 10)
-        ]
+            ("Invite to Church/Activity", 30),
+            ("Be a Good Example", 24),
+            ("Social Media Post", 16),
+            ("Give a Book of Mormon", 13),
+            ("Talk About Beliefs", 10),
+            ("Serve a Mission", 7),
+        ],
     },
     {
-        "question": "Groups of people in the Book of Mormon.",
+        "question": "Name something families do for Come, Follow Me study.",
         "answers": [
-            ("Nephites", 35),
-            ("Lamanites", 30),
-            ("Jaredites", 15),
-            ("Zoramites", 10),
-            ("Mulekites", 5),
-            ("Gadianton Robbers", 5)
-        ]
+            ("Read the Chapters", 32),
+            ("Watch Church Videos", 21),
+            ("Discuss Questions", 17),
+            ("Listen to a Podcast", 12),
+            ("Kids' Crafts / Coloring", 10),
+            ("Catch Up Sunday Night", 8),
+        ],
     },
     {
-        "question": "Ways to pay tithing.",
+        "question": "Name a treat served after a Church activity or devotional.",
         "answers": [
-            ("Online", 40),
-            ("Envelope / Paper", 35),
-            ("Give to Bishop", 15),
-            ("In Settlement", 10)
-        ]
+            ("Cookies", 33),
+            ("Brownies", 22),
+            ("Doughnuts", 16),
+            ("Ice Cream / Floats", 12),
+            ("Rice Krispies Treats", 9),
+            ("Punch / Lemonade", 8),
+        ],
     },
     {
-        "question": "Relief Society Activities.",
+        "question": "Name something that happens at a missionary farewell or homecoming.",
         "answers": [
-            ("Service Project", 30),
-            ("Crafts", 20),
-            ("Dinner / Lunch", 15),
-            ("Lesson / Speaker", 15),
-            ("Visiting Teaching (Ministering)", 10),
-            ("Exercise", 5)
-        ]
+            ("Missionary Gives a Talk", 33),
+            ("Extended Family Visits", 21),
+            ("Open House / Lunch", 17),
+            ("Musical Number", 12),
+            ("Tears & Big Hugs", 10),
+            ("Extra Chairs in Overflow", 7),
+        ],
     },
     {
-        "question": "Things in the Church Kitchen.",
+        "question": "Name a famous phrase or motto from modern Church leaders.",
         "answers": [
-            ("Oven / Stove", 25),
-            ("Refrigerator", 20),
-            ("Serving Window", 15),
-            ("Lots of silverware", 10),
-            ("Punch bowl", 10),
-            ("Cleaning supplies", 10)
-        ]
+            ("Think Celestial", 32),
+            ("Hear Him", 22),
+            ("Doubt Your Doubts", 16),
+            ("Press Forward", 12),
+            ("Choose the Right", 10),
+            ("Let God Prevail", 8),
+        ],
     },
     {
-        "question": "Names of Christ.",
+        "question": "Name something students do to stay awake in early-morning Seminary.",
         "answers": [
-            ("Jesus", 25),
-            ("Savior", 20),
-            ("Redeemer", 15),
-            ("Lord", 10),
-            ("Messiah", 10),
-            ("Lamb of God", 10),
-            ("Prince of Peace", 5),
-            ("Jehovah", 5)
-        ]
+            ("Drink Hot Cocoa / Soda", 29),
+            ("Eat Snacks / Candy", 24),
+            ("Sit Up / Stand Up", 17),
+            ("Take Notes / Doodle", 13),
+            ("Splash Cold Water", 9),
+            ("Participate in Class", 8),
+        ],
     },
     {
-        "question": "Things we are thankful for.",
+        "question": "Name a covenant we make at baptism.",
         "answers": [
-            ("Family", 30),
-            ("Gospel / Church", 20),
-            ("Savior / Jesus", 15),
-            ("Home / Food", 15),
-            ("Prophet", 10),
-            ("Health", 5)
-        ]
-    }
+            ("Take Christ's Name", 31),
+            ("Keep His Commandments", 25),
+            ("Always Remember Him", 18),
+            ("Bear Others' Burdens", 11),
+            ("Stand as a Witness", 9),
+            ("Comfort Those in Need", 6),
+        ],
+    },
+    {
+        "question": "Name something people get nervous about doing at Church.",
+        "answers": [
+            ("Giving a Talk", 35),
+            ("Saying Opening Prayer", 22),
+            ("Bearing Testimony", 16),
+            ("Reading Out Loud", 11),
+            ("Singing / Playing Piano", 9),
+            ("Passing the Sacrament", 7),
+        ],
+    },
+    {
+        "question": "Name a President of the Church from the Restoration.",
+        "answers": [
+            ("Joseph Smith", 30),
+            ("Russell M. Nelson", 20),
+            ("Brigham Young", 15),
+            ("Gordon B. Hinckley", 11),
+            ("Thomas S. Monson", 9),
+            ("Dallin H. Oaks", 6),
+            ("Spencer W. Kimball", 5),
+            ("Ezra Taft Benson", 4),
+        ],
+    },
+    {
+        "question": "Name something you might see when doing family history.",
+        "answers": [
+            ("Family Tree Chart", 30),
+            ("Old Photos", 24),
+            ("Birth / Census Records", 16),
+            ("Famous Relatives", 12),
+            ("Headstones / Cemeteries", 10),
+            ("Record Hints / Indexing", 8),
+        ],
+    },
+    {
+        "question": "Name a Book of Mormon story every teenager knows.",
+        "answers": [
+            ("Nephi & Brass Plates", 28),
+            ("Ammon & King's Sheep", 23),
+            ("Stripling Warriors", 18),
+            ("Abinadi & King Noah", 12),
+            ("Brother of Jared Stones", 10),
+            ("Christ Visits Nephites", 9),
+        ],
+    },
+    {
+        "question": "Name a reason students love their Seminary teacher.",
+        "answers": [
+            ("Brings Treats / Donuts", 32),
+            ("Makes Lessons Fun", 24),
+            ("Shares Great Stories", 16),
+            ("Plays Review Games", 12),
+            ("Truly Cares About Us", 10),
+            ("Ends Class on Time", 6),
+        ],
+    },
+    {
+        "question": "Name something that happens when it's your turn to clean the church.",
+        "answers": [
+            ("Vacuuming the Chapel", 31),
+            ("Wiping Glass Doors", 22),
+            ("Cleaning Bathrooms", 18),
+            ("Taking Out Trash", 12),
+            ("Kids Playing with Vacuums", 10),
+            ("Showing Up Late", 7),
+        ],
+    },
+    {
+        "question": "Name something you might find in a Primary teacher's bag.",
+        "answers": [
+            ("Crayons / Markers", 31),
+            ("Candy / Stickers", 24),
+            ("Coloring Pages", 18),
+            ("Gospel Art Pictures", 12),
+            ("Tissues / Sanitizer", 9),
+            ("CTR Rings", 6),
+        ],
+    },
+    {
+        "question": "Name a topic covered in the For the Strength of Youth guide.",
+        "answers": [
+            ("Body / Modesty & Health", 27),
+            ("Good Media & Music", 22),
+            ("Friendships & Dating", 18),
+            ("Honesty & Integrity", 13),
+            ("Clean Language", 11),
+            ("Keeping the Sabbath", 9),
+        ],
+    },
+    {
+        "question": "Name something future missionaries do when opening their call.",
+        "answers": [
+            ("Read It Out Loud", 31),
+            ("Record a Video", 23),
+            ("Cry / Scream with Joy", 18),
+            ("Gather Family & Friends", 13),
+            ("Look It Up on a Map", 9),
+            ("Celebrate with Food", 6),
+        ],
+    },
+    {
+        "question": "Name a way you can tell you're feeling the Holy Ghost.",
+        "answers": [
+            ("Peace & Calm", 34),
+            ("Warmth in Your Heart", 24),
+            ("Clear Thoughts / Ideas", 15),
+            ("Joy & Love", 12),
+            ("Desire to Do Good", 9),
+            ("Feeling Comforted", 6),
+        ],
+    },
+    {
+        "question": "Name something people accidentally forget on Sunday morning.",
+        "answers": [
+            ("Scriptures", 31),
+            ("Tithing / Fast Offering", 19),
+            ("Tie / Belt / Shoes", 17),
+            ("Prepared Talk / Lesson", 13),
+            ("Kids' Quiet Snacks", 11),
+            ("Temple Recommend", 9),
+        ],
+    },
+    {
+        "question": "Name a famous Latter-day Saint pioneer story or symbol.",
+        "answers": [
+            ("Handcarts", 32),
+            ("Seagulls & Crickets", 24),
+            ("Covered Wagons", 16),
+            ("Crossing Frozen River", 11),
+            ("'This Is the Place'", 10),
+            ("Bonnets / Pioneer Trek", 7),
+        ],
+    },
+    {
+        "question": "Name something taught in the Word of Wisdom (D&C 89).",
+        "answers": [
+            ("No Alcohol", 28),
+            ("No Tobacco / Smoking", 23),
+            ("No Coffee or Tea", 20),
+            ("Eat Fruits & Herbs", 12),
+            ("Grains / Wheat", 10),
+            ("Eat Meat Sparingly", 7),
+        ],
+    },
+    {
+        "question": "Name something you might see on the wall of a Latter-day Saint home.",
+        "answers": [
+            ("Picture of Jesus Christ", 34),
+            ("Temple Photo", 24),
+            ("Family Proclamation", 16),
+            ("Family Photos", 12),
+            ("The Living Christ", 8),
+            ("Youth Theme Poster", 6),
+        ],
+    },
 ]
